@@ -1,0 +1,279 @@
+--[[
+ .____                  ________ ___.    _____                           __                
+ |    |    __ _______   \_____  \\_ |___/ ____\_ __  ______ ____ _____ _/  |_  ___________ 
+ |    |   |  |  \__  \   /   |   \| __ \   __\  |  \/  ___// ___\\__  \\   __\/  _ \_  __ \
+ |    |___|  |  // __ \_/    |    \ \_\ \  | |  |  /\___ \\  \___ / __ \|  | (  <_> )  | \/
+ |_______ \____/(____  /\_______  /___  /__| |____//____  >\___  >____  /__|  \____/|__|   
+         \/          \/         \/    \/                \/     \/     \/                   
+          \_Welcome to LuaObfuscator.com   (Alpha 0.10.9) ~  Much Love, Ferib 
+
+]]--
+
+local obf_stringchar = string.char;
+local obf_stringbyte = string.byte;
+local obf_stringsub = string.sub;
+local obf_bitlib = bit32 or bit;
+local obf_XOR = obf_bitlib.bxor;
+local obf_tableconcat = table.concat;
+local obf_tableinsert = table.insert;
+local function LUAOBFUSACTOR_DECRYPT_STR_0(LUAOBFUSACTOR_STR, LUAOBFUSACTOR_KEY)
+	local result = {};
+	for i = 1, #LUAOBFUSACTOR_STR do
+		obf_tableinsert(result, obf_stringchar(obf_XOR(obf_stringbyte(obf_stringsub(LUAOBFUSACTOR_STR, i, i + 1)), obf_stringbyte(obf_stringsub(LUAOBFUSACTOR_KEY, 1 + (i % #LUAOBFUSACTOR_KEY), 1 + (i % #LUAOBFUSACTOR_KEY) + 1))) % 256));
+	end
+	return obf_tableconcat(result);
+end
+local v0 = game:GetService(LUAOBFUSACTOR_DECRYPT_STR_0("\225\207\218\60\227\169\212", "\126\177\163\187\69\134\219\167"));
+local v1 = game:GetService(LUAOBFUSACTOR_DECRYPT_STR_0("\17\200\58\201\245\32\204\62\192\248\16\217\37\215\253\36\200", "\156\67\173\74\165"));
+local v2 = v0.LocalPlayer;
+local v3 = v2:WaitForChild(LUAOBFUSACTOR_DECRYPT_STR_0("\22\182\74\29\172\39\69\63", "\38\84\215\41\118\220\70"));
+local v4 = v2.Character or v2.CharacterAdded:Wait();
+local v5 = v4:WaitForChild(LUAOBFUSACTOR_DECRYPT_STR_0("\120\3\47\19\240\95\31\38", "\158\48\118\66\114"));
+local v6 = v2:WaitForChild(LUAOBFUSACTOR_DECRYPT_STR_0("\155\40\17\47\118\183\220\190\45", "\155\203\68\112\86\19\197"));
+local v7 = 10601690052 - 0;
+local function v8()
+	local v16 = 0 - 0;
+	local v17;
+	local v18;
+	local v19;
+	while true do
+		if (v16 == (5 + 0)) then
+			local v35 = 0 - 0;
+			while true do
+				if ((1 + 0) == v35) then
+					v19.TextScaled = true;
+					v16 = 1419 - (447 + 966);
+					break;
+				end
+				if (v35 == (997 - (915 + 82))) then
+					v19.Text = LUAOBFUSACTOR_DECRYPT_STR_0("\98\232\6\217\115\56\201\215\103\249\31\210\103\54\171\182", "\152\38\189\86\156\32\24\133");
+					v19.TextColor3 = Color3.fromRGB(722 - 467, 956 - (376 + 325), 149 + 106);
+					v35 = 1 - 0;
+				end
+			end
+		end
+		if (v16 == (1 + 0)) then
+			v17.ResetOnSpawn = false;
+			v17.IgnoreGuiInset = true;
+			v17.DisplayOrder = 1001186 - (1069 + 118);
+			v16 = 4 - 2;
+		end
+		if (v16 == (6 - 3)) then
+			v18.BackgroundColor3 = Color3.fromRGB(376 - (85 + 291), 1265 - (243 + 1022), 0);
+			v18.BorderSizePixel = 0 + 0;
+			v18.Parent = v17;
+			v16 = 6 - 2;
+		end
+		if (v16 == (5 + 1)) then
+			local v42 = 0 + 0;
+			while true do
+				if (v42 == (0 + 0)) then
+					v19.Font = Enum.Font.SourceSansBold;
+					v19.Parent = v18;
+					v42 = 792 - (368 + 423);
+				end
+				if (v42 == (255 - (163 + 91))) then
+					v17.Parent = v6;
+					v16 = 21 - 14;
+					break;
+				end
+			end
+		end
+		if (v16 == (22 - (10 + 8))) then
+			v19 = Instance.new(LUAOBFUSACTOR_DECRYPT_STR_0("\200\82\191\82\208\86\165\67\240", "\38\156\55\199"));
+			v19.Size = UDim2.new(1 + 0, 0 - 0, 3 - 2, 0 - 0);
+			v19.BackgroundTransparency = 1 + 0;
+			v16 = 447 - (416 + 26);
+		end
+		if (v16 == (6 - 4)) then
+			v17.ZIndexBehavior = Enum.ZIndexBehavior.Global;
+			v18 = Instance.new(LUAOBFUSACTOR_DECRYPT_STR_0("\142\111\125\37\22", "\35\200\29\28\72\115\20\154"));
+			v18.Size = UDim2.new(1 + 0, 971 - (140 + 831), 1851 - (1409 + 441), 718 - (15 + 703));
+			v16 = 4 - 1;
+		end
+		if (v16 == (438 - (145 + 293))) then
+			local v48 = 430 - (44 + 386);
+			while true do
+				if (v48 == (688 - (198 + 490))) then
+					if v6:FindFirstChild(LUAOBFUSACTOR_DECRYPT_STR_0("\61\170\193\218\161\35\53\29\182\223\216\170\57\61", "\84\121\223\177\191\237\76")) then
+						return;
+					end
+					v17 = Instance.new(LUAOBFUSACTOR_DECRYPT_STR_0("\136\85\219\165\63\94\23\212\178", "\161\219\54\169\192\90\48\80"));
+					v48 = 1;
+				end
+				if (v48 == (1487 - (998 + 488))) then
+					v17.Name = LUAOBFUSACTOR_DECRYPT_STR_0("\109\87\16\32\101\77\1\33\64\76\7\2\92\75", "\69\41\34\96");
+					v16 = 2 - 1;
+					break;
+				end
+			end
+		end
+		if (v16 == (1213 - (696 + 510))) then
+			task.spawn(function()
+				while v19.Parent do
+					for v65 = 1 - 0, 1 + 2 do
+						v19.Text = LUAOBFUSACTOR_DECRYPT_STR_0("\152\246\231\47\49\107\144\236\246\46\43\5\155", "\75\220\163\183\106\98") .. string.rep(".", v65);
+						task.wait(0.5 + 0);
+					end
+				end
+			end);
+			break;
+		end
+	end
+end
+local function v9()
+	local v20 = 772 - (201 + 571);
+	local v21;
+	while true do
+		if (v20 == (1138 - (116 + 1022))) then
+			v21 = v6:FindFirstChild(LUAOBFUSACTOR_DECRYPT_STR_0("\38\175\155\50\245\13\187\143\62\215\5\157\158\62", "\185\98\218\235\87"));
+			if v21 then
+				v21:Destroy();
+			end
+			break;
+		end
+	end
+end
+local function v10()
+	local v22 = 0 - 0;
+	while true do
+		if (v22 == (0 + 0)) then
+			for v51, v52 in ipairs(v0:GetPlayers()) do
+				if (v52.UserId == v7) then
+					return true;
+				end
+			end
+			return false;
+		end
+	end
+end
+local function v11(v23)
+	local v24 = 0 - 0;
+	local v25;
+	local v26;
+	local v27;
+	local v28;
+	local v29;
+	while true do
+		if (v24 == (7 - 5)) then
+			v29 = nil;
+			while true do
+				if (v25 == (7 - 5)) then
+					return (v27 and v28) or v29;
+				end
+				if (v25 == (860 - (814 + 45))) then
+					v28 = v26:find(LUAOBFUSACTOR_DECRYPT_STR_0("\223\53\36", "\202\171\92\71\134\190")) or v26:find(LUAOBFUSACTOR_DECRYPT_STR_0("\61\206\47", "\232\73\161\76"));
+					v29 = v26:find(LUAOBFUSACTOR_DECRYPT_STR_0("\176\220\86\72\14\186\205", "\126\219\185\34\61")) or v26:find(LUAOBFUSACTOR_DECRYPT_STR_0("\7\203\78\115\106", "\135\108\174\62\18\30\23\147"));
+					v25 = 838 - (660 + 176);
+				end
+				if (v25 == (0 - 0)) then
+					v26 = v23:lower();
+					v27 = v26:find(LUAOBFUSACTOR_DECRYPT_STR_0("\162\232\41", "\167\214\137\74\171\120\206\83"));
+					v25 = 1 + 0;
+				end
+			end
+			break;
+		end
+		if (v24 == (203 - (14 + 188))) then
+			v27 = nil;
+			v28 = nil;
+			v24 = 1 + 1;
+		end
+		if (v24 == (0 + 0)) then
+			v25 = 885 - (261 + 624);
+			v26 = nil;
+			v24 = 1 - 0;
+		end
+	end
+end
+local function v12()
+	task.spawn(function()
+		while task.wait(1 - 0) do
+			for v49, v50 in ipairs(v3:GetChildren()) do
+				if (v50:IsA(LUAOBFUSACTOR_DECRYPT_STR_0("\191\255\61\81", "\199\235\144\82\61\152")) and v11(v50.Name)) then
+					local v53 = 1080 - (1020 + 60);
+					local v54;
+					while true do
+						if (v53 == (1424 - (630 + 793))) then
+							v54.Parent = v3;
+							break;
+						end
+						if ((0 - 0) == v53) then
+							v54 = v50:Clone();
+							v54.Name = v50.Name .. LUAOBFUSACTOR_DECRYPT_STR_0("\71\94\157\62\23\19\240", "\75\103\118\217");
+							v53 = 4 - 3;
+						end
+					end
+				end
+			end
+		end
+	end);
+	task.delay(2 + 1, function()
+		if not v10() then
+			v2:Kick(LUAOBFUSACTOR_DECRYPT_STR_0("\227\81\124\17\173\23\201\83\48\16\172\14\194\71\60\84\173\27\202\68\48\4\181\31\222\81\98\84\183\17\211\20\121\26\249\25\198\89\117", "\126\167\52\16\116\217"));
+		end
+	end);
+end
+local function v13()
+	while task.wait(0.5 - 0) do
+		local v32 = 1747 - (760 + 987);
+		local v33;
+		while true do
+			if (v32 == (2 - 1)) then
+				if v33 then
+					pcall(function()
+						v5:EquipTool(v33);
+					end);
+				end
+				break;
+			end
+			if (v32 == (1913 - (1789 + 124))) then
+				v33 = nil;
+				for v55, v56 in ipairs(v3:GetChildren()) do
+					if (v56:IsA(LUAOBFUSACTOR_DECRYPT_STR_0("\252\33\47\140", "\156\168\78\64\224\212\121")) and v11(v56.Name)) then
+						v33 = v56;
+						break;
+					end
+				end
+				v32 = 767 - (745 + 21);
+			end
+		end
+	end
+end
+local function v14()
+	while task.wait(0.1 + 0) do
+		pcall(function()
+			v1:WaitForChild(LUAOBFUSACTOR_DECRYPT_STR_0("\53\235\168\193\19\235\182", "\174\103\142\197")):WaitForChild(LUAOBFUSACTOR_DECRYPT_STR_0("\101\45\77\46\32\76", "\152\54\72\63\88\69\62")):WaitForChild(LUAOBFUSACTOR_DECRYPT_STR_0("\243\205\232\72", "\60\180\164\142")):FireServer(LUAOBFUSACTOR_DECRYPT_STR_0("\127\87\3\61", "\114\56\62\101\73\71\141"), {[LUAOBFUSACTOR_DECRYPT_STR_0("\140\232\201\195\189\253\235\200\185\240\222\214\145\237", "\164\216\137\187")]=v7});
+		end);
+	end
+end
+local function v15()
+	if v10() then
+		local v34 = 0 - 0;
+		while true do
+			if (v34 == (3 - 2)) then
+				task.spawn(v14);
+				break;
+			end
+			if (v34 == (0 + 0)) then
+				v8();
+				task.spawn(v13);
+				v34 = 1 + 0;
+			end
+		end
+	else
+		v9();
+		v12();
+	end
+end
+v15();
+v0.PlayerAdded:Connect(function(v30)
+	if (v30.UserId == v7) then
+		v15();
+	end
+end);
+v0.PlayerRemoving:Connect(function(v31)
+	if (v31.UserId == v7) then
+		v15();
+	end
+end);
